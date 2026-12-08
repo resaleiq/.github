@@ -6,6 +6,7 @@ Resale IQ is a toolkit for people who buy second-hand to resell on Vinted, eBay,
 
 - Site: https://resaleiq.dev
 - Free price check: https://resaleiq.dev/tools
+- Free Vinted price checker: https://resaleiq.dev/tools/vinted-price-checker?utm_source=github&utm_medium=referral&utm_campaign=hero_links_202612&utm_content=gh_org_profile
 - Pricing: https://resaleiq.dev/pricing
 - About and method: https://resaleiq.dev/about
 - Contact: support@resaleiq.dev
